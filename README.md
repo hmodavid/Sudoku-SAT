@@ -6,6 +6,7 @@ mostra o trecho do código usado e o tipo de prova lógica que ela representa, e
 célula em vez de resolver de uma vez. Funciona com teclado e com **mouse**.
 
 Atividade de **Lógica para Computação** (UFC Quixadá): modelar o sudoku em SAT e resolver a grade do enunciado.
+Vídeo de apresentação: https://youtu.be/_IpbRrAsEqE
 
 ## Executar
 
